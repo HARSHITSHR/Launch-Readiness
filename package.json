@@ -5,7 +5,7 @@
   "description": "Launch Readiness: audits a vibecoded app's code and live site, tests it for bugs and runs an AI premortem panel, then decides go or no go. Free and offline on a local model through Ollama.",
   "main": "main.js",
   "author": "Harshit Shroff",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder --win"

@@ -109,8 +109,6 @@ This creates `dist\Launch Readiness Setup 1.0.0.exe`. Double click it to install
 
 ## License
 
-MIT
+Copyright (c) 2026 Harshit Shroff. All rights reserved.
 
-## License
-
-[MIT](LICENSE) © 2026 Harshit Shroff
+The source code is public for viewing only. Using, copying, modifying or distributing this software requires written permission. See [LICENSE](LICENSE). To request a license, contact me on [LinkedIn](https://www.linkedin.com/in/harshit-shroff29/).
